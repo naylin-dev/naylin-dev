@@ -49,15 +49,15 @@
 <!--START_SECTION:waka-->
 
 ```rust
-From: 15 November 2026 - To: 15 December 2026
+From: 16 November 2026 - To: 16 December 2026
 
-Total Time: 155 hrs 4 mins
+Total Time: 149 hrs 18 mins
 
-Other             95 hrs 7 mins         >>>>>>>>>>---------------   38.02 %
-Python            84 hrs 22 mins        >>>>>>>>-----------------   33.72 %
-Markdown          46 hrs 27 mins        >>>>>--------------------   18.57 %
-HTML              9 hrs 54 mins         >------------------------   03.96 %
-JavaScript        3 hrs 14 mins         -------------------------   01.29 %
+Other             103 hrs 28 mins       >>>>>>>>>>---------------   40.93 %
+Python            79 hrs 54 mins        >>>>>>>>-----------------   31.61 %
+Markdown          44 hrs 21 mins        >>>>---------------------   17.55 %
+HTML              11 hrs 35 mins        >------------------------   04.58 %
+JavaScript        3 hrs 5 mins          -------------------------   01.22 %
 ```
 
 <!--END_SECTION:waka-->
